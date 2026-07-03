@@ -8,6 +8,8 @@ I'm a **Senior Full Stack Developer** and proud **Nuxt Team Member** from Bavari
 - **And everything in between**
 
 ## Open Source
+My newest and also biggest project is [**jasyPDF**](https://github.com/jasy-pdf/jasy) — author PDFs as Vue 3 components and render them straight in the browser, no headless browser required. Real layout, pagination and tables, with XRechnung and ZUGFeRD e-invoicing out of the box (Nuxt module available).
+
 I created and maintain [**vorm-vue**](https://github.com/Flo0806/vorm-vue) and [**vorm-nuxt**](https://github.com/Flo0806/vorm-nuxt) — form builder and validation packages that aim to make handling forms less painful.
 
 I'm also the creator of [**nuxt.care**](https://nuxt.care) — a Nuxt module audit tool that helps you keep your Nuxt modules up-to-date and secure.
